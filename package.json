@@ -1,0 +1,32 @@
+{
+  "name": "blog",
+  "version": "1.0.0",
+  "description": "REST API endpoints for a blog application",
+  "homepage": "https://github.com/walteraizonofe26-dotcom/node_blog_project#readme",
+  "bugs": {
+    "url": "https://github.com/walteraizonofe26-dotcom/node_blog_project/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/walteraizonofe26-dotcom/node_blog_project.git"
+  },
+  "license": "ISC",
+  "author": "Michael Walter",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cloudinary": "^1.41.3",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.13.2",
+    "multer": "^2.5.0",
+    "multer-storage-cloudinary": "^4.0.0"
+  }
+}
